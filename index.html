@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hina Asif | Resume</title>
+<style>
+  :root { --ink:#1f2933; --muted:#5b6770; --line:#d9dfe3; --accent:#0f6b73; --bg:#f6f7f8; --card:#ffffff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+  header { background: var(--accent); color: #fff; padding: 56px 20px 48px; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.6rem; font-weight: 700; letter-spacing: .5px; }
+  .meta { margin-top: 6px; font-size: 1.05rem; opacity: .95; }
+  .id { display: inline-block; margin-top: 14px; padding: 4px 12px; border: 1px solid rgba(255,255,255,.6); border-radius: 4px; font-size: .95rem; }
+  main { max-width: 860px; margin: -24px auto 40px; padding: 0 20px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 26px 28px; margin-bottom: 20px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.35rem; color: var(--accent); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid var(--line); }
+  h3 { font-size: 1.05rem; }
+  .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .when { color: var(--muted); font-size: .93rem; }
+  .item { margin-bottom: 16px; }
+  .item:last-child { margin-bottom: 0; }
+  .item p, .item li { color: var(--muted); }
+  ul { padding-left: 20px; }
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+  .skills li { background: #e8f2f3; color: var(--accent); border: 1px solid #c4dde0; padding: 5px 14px; border-radius: 4px; font-size: .95rem; }
+  .contact li { list-style: none; margin-bottom: 6px; }
+  .contact span { display: inline-block; width: 90px; font-weight: 600; }
+  a { color: var(--accent); }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 0 20px 36px; }
+  @media (max-width: 560px) { h1 { font-size: 2rem; } section { padding: 20px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Hina Asif</h1>
+    <p class="meta">Computer Science Student, University of Management and Technology (UMT), Lahore</p>
+    <span class="id">Student ID: F20242661324</span>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science undergraduate at UMT, Lahore. I enjoy building clean frontend web pages and have hands-on experience designing websites with Elementor. I am also comfortable with databases and data structures, and I am building my skills in Linux and cloud computing.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><h3>BS Computer Science</h3><span class="when">2023 - Present</span></div>
+      <p>University of Management and Technology (UMT), Lahore</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Intermediate (Computer Science)</h3><span class="when">Completed</span></div>
+      <p>Unique College, Lahore</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Matriculation</h3><span class="when">Completed</span></div>
+      <p>Mansoor School</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML and CSS</li>
+      <li>Frontend Web Design (Elementor)</li>
+      <li>Databases</li>
+      <li>Data Structures</li>
+      <li>Linux</li>
+      <li>Cloud Computing (AWS EC2)</li>
+      <li>Git and GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="item">
+      <h3>Student Library Management System</h3>
+      <p>A database-driven system to manage students, books and issue records.</p>
+    </div>
+    <div class="item">
+      <h3>Personal Resume Website</h3>
+      <p>This page. Built with HTML, CSS and JavaScript, version controlled with Git, and deployed on an Amazon EC2 instance (Apache web server) and on GitHub Pages.</p>
+    </div>
+    <div class="item">
+      <h3>Frontend Website Pages</h3>
+      <p>Designed frontend pages with Elementor during a short web design course at Connect Solution.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li><span>Email:</span> <a href="mailto:ahina7877@gmail.com">ahina7877@gmail.com</a></li>
+      <li><span>Phone:</span> +92 360414835</li>
+      <li><span>Location:</span> Lahore, Pakistan</li>
+      <li><span>GitHub:</span> <a href="https://github.com/hinaasif324">github.com/hinaasif324</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>Hina Asif | F20242661324 | <span id="year"></span></footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
